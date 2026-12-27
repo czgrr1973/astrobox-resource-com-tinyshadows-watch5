@@ -1,0 +1,41 @@
+{
+  "item": {
+    "id": "com.tinyshadows.watch5",
+    "restype": "quick_app",
+    "name": "小小的身影，重叠的内心 红米移植版",
+    "description": "《小小的身影，重叠的内心》REDMI Watch 5 eSIM / Watch 6 免费同人移植版。432×514 适配，含完整剧情、原版立绘/CG/语音/BGM、8 组鉴赏与音声鉴赏；支持表冠阅读、自动/80 位存档、浅色对话框和人物头像。完全免费，无广告/内购/付费解锁。",
+    "preview": [
+      "media/reader.png",
+      "media/saves.png",
+      "media/settings-watch.png",
+      "media/home.png"
+    ],
+    "icon": "media/icon-1x1-512.webp",
+    "cover": "media/cover-3x2-1200x800.webp",
+    "author": [
+      {
+        "name": "czgrr1973",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "5.4.0",
+      "file_name": "downloads/com.tinyshadows.watch5.release.5.4.0.rpk",
+      "versionCode": 11
+    },
+    "xmrw5xring": {
+      "version": "5.4.0",
+      "file_name": "downloads/com.tinyshadows.watch5.release.5.4.0.rpk",
+      "versionCode": 11
+    },
+    "xmrw6": {
+      "version": "5.4.0",
+      "file_name": "downloads/com.tinyshadows.watch5.release.5.4.0.rpk",
+      "versionCode": 11
+    }
+  },
+  "ext": {}
+}
